@@ -20,6 +20,7 @@ Perfect entry points for understanding engineering fundamentals, robotics timeli
 
 *   [Get Into Robotics Portal](https://getintorobotics.com/#learn-robotics) — A comprehensive roadmap and learning hub for absolute beginners.
 *   [LearnRobotics Ultimate Guide](https://www.learnrobotics.org/blog/learn-robotics-guide/) — Steps, tools, and strategies on how to systematically break into the robotics field.
+*   [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — English and Chinese guide to source links for robotics hardware, software, models and datasets.
 *   [VEX Robotics: Get Started Engineering](https://kb.vex.com/hc/en-us/articles/8780653442964-Get-Started-Engineering) — A clean primer on structural mechanics, electronics, and design thinking.
 *   [Stanford Introduction to Robotics (Lecture 1)](https://www.youtube.com/watch?v=0yD3uBshJB0) — Professor Oussama Khatib's iconic introductory lecture covering the core history, mathematical abstractions, and tactile sensing goals in robotics.
 
